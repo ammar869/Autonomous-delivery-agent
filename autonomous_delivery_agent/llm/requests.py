@@ -1,0 +1,33 @@
+"""20 natural-language dispatcher requests of increasing difficulty (D2)."""
+
+# (id, text, intended_tool, intended_args)
+REQUESTS = [
+    (1, "Plan the best route.", "plan_route", {"algorithm": "astar"}),
+    (2, "Use BFS to plan the route.", "plan_route", {"algorithm": "bfs"}),
+    (3, "Plan with uniform cost search.", "plan_route", {"algorithm": "ucs"}),
+    (4, "Use greedy best first.", "plan_route", {"algorithm": "greedy"}),
+    (5, "Plan with A star.", "plan_route", {"algorithm": "astar"}),
+    (6, "Avoid mud when planning.", "plan_route", {"algorithm": "astar", "avoid_mud": True}),
+    (7, "Plan a route that uses less than 200 fuel.", "plan_route",
+     {"algorithm": "astar", "max_fuel": 200}),
+    (8, "Use A star and avoid mud.", "plan_route",
+     {"algorithm": "astar", "avoid_mud": True}),
+    (9, "Plan with iterative deepening.", "plan_route", {"algorithm": "ids"}),
+    (10, "Plan with depth limited search.", "plan_route", {"algorithm": "dls"}),
+    (11, "Avoid mud and use less than 300 fuel.", "plan_route",
+     {"algorithm": "astar", "avoid_mud": True, "max_fuel": 300}),
+    (12, "Is cell (2, 3) a teleport?", "twist_info", {"cell": [2, 3]}),
+    (13, "Tell me about wind at cell (40, 40).", "twist_info", {"cell": [40, 40]}),
+    (14, "Deliver using under sixty fuel.", "plan_route",
+     {"algorithm": "astar", "max_fuel": 60}),
+    (15, "Step down one move.", "simulate", {"action": 0}),
+    (16, "Plan the cheapest route avoiding mud with budget 250.", "plan_route",
+     {"algorithm": "astar", "avoid_mud": True, "max_fuel": 250}),
+    (17, "Use A star to avoid mud, then tell me about cell (5, 5).", "plan_route",
+     {"algorithm": "astar", "avoid_mud": True}),
+    (18, "Simulate moving right.", "simulate", {"action": 2}),
+    (19, "Plan with less than 500 fuel using greedy.", "plan_route",
+     {"algorithm": "greedy", "max_fuel": 500}),
+    (20, "Avoid mud, use under 400 fuel, plan with A star.", "plan_route",
+     {"algorithm": "astar", "avoid_mud": True, "max_fuel": 400}),
+]

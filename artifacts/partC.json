@@ -1,0 +1,41 @@
+{
+  "stamp": "Ammar Hassan (534672) | Alyan Khan (534664) | Abdul Mohiz (534658)",
+  "rows": [
+    {
+      "depth": 2,
+      "minimax_nodes": 21,
+      "alphabeta_nodes": 20,
+      "saved_pct": 4.761904761904767,
+      "minimax_value": 2.305843009213694e+18,
+      "alphabeta_value": 2.305843009213694e+18,
+      "values_equal": true
+    },
+    {
+      "depth": 3,
+      "minimax_nodes": 75,
+      "alphabeta_nodes": 48,
+      "saved_pct": 36.0,
+      "minimax_value": 2.305843009213694e+18,
+      "alphabeta_value": 2.305843009213694e+18,
+      "values_equal": true
+    },
+    {
+      "depth": 4,
+      "minimax_nodes": 255,
+      "alphabeta_nodes": 111,
+      "saved_pct": 56.470588235294116,
+      "minimax_value": 2.305843009213694e+18,
+      "alphabeta_value": 2.305843009213694e+18,
+      "values_equal": true
+    },
+    {
+      "depth": 5,
+      "minimax_nodes": 945,
+      "alphabeta_nodes": 225,
+      "saved_pct": 76.19047619047619,
+      "minimax_value": 2.305843009213694e+18,
+      "alphabeta_value": 2.305843009213694e+18,
+      "values_equal": true
+    }
+  ]
+}

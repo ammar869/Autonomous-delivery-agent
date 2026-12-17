@@ -1,0 +1,39 @@
+{
+  "stamp": "Ammar Hassan (534672) | Alyan Khan (534664) | Abdul Mohiz (534658)",
+  "C3": {
+    "runs": 5,
+    "mean_slips": 30.0,
+    "mean_replans": 30.0,
+    "mean_planned_cost": 239.0,
+    "mean_actual_cost": 398.8,
+    "mean_extra_cost": 159.8,
+    "all_success": true
+  },
+  "C4_best": {
+    "progress": 0.5,
+    "safety": 0.0,
+    "race": 0.0,
+    "mobility": 0.0
+  },
+  "C5": {
+    "n": 30,
+    "wins": 26,
+    "draws": 4,
+    "losses": 0,
+    "win_rate": 0.8666666666666667,
+    "draw_rate": 0.13333333333333333,
+    "loss_rate": 0.0,
+    "win_ci": [
+      0.7031831605558306,
+      0.9469043057578189
+    ],
+    "draw_ci": [
+      0.05309569424218104,
+      0.2968168394441695
+    ],
+    "loss_ci": [
+      0.0,
+      0.113517091390478
+    ]
+  }
+}

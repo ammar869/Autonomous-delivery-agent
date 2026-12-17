@@ -1,0 +1,14 @@
+Ammar Hassan (534672) | Alyan Khan (534664) | Abdul Mohiz (534658)
+instance_id=79d1e83c adversary=interceptor depth=5
+
+C3. Slip and replanning (5 seeds)
+  mean slips=30.00 mean replans=30.00
+  planned_cost=239.0 actual_cost=398.8 extra_cost=159.8 all_success=True
+
+C4. Best weights (grid search): {'progress': 0.5, 'safety': 0.0, 'race': 0.0, 'mobility': 0.0} (win_rate=0.833)
+
+C5. 30 games vs interceptor
+  wins=26 draws=4 losses=0
+  win  86.7% CI95=[70.3,94.7]
+  draw 13.3% CI95=[5.3,29.7]
+  loss 0.0% CI95=[0.0,11.4]

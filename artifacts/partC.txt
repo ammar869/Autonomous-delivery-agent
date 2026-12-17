@@ -1,0 +1,9 @@
+Ammar Hassan (534672) | Alyan Khan (534664) | Abdul Mohiz (534658)
+instance_id=79d1e83c adversary=interceptor rival_depth=5
+reduced game: window radius=3 cells=28 target=(7, 8) rival_start=(2, 3) max_depth=15
+
+depth  minimax_nodes  alphabeta_nodes   saved% values_equal
+    2             21               20     4.76         True
+    3             75               48    36.00         True
+    4            255              111    56.47         True
+    5            945              225    76.19         True

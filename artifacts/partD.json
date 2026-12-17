@@ -1,0 +1,262 @@
+{
+  "stamp": "Ammar Hassan (534672) | Alyan Khan (534664) | Abdul Mohiz (534658)",
+  "rows": [
+    {
+      "id": 1,
+      "text": "Plan the best route.",
+      "llm_ok": true,
+      "llm_cost": 239.0,
+      "llm_tool": "plan_route",
+      "direct_ok": true,
+      "direct_cost": 239.0,
+      "val_errors": [],
+      "no_val_ok": true,
+      "errors": []
+    },
+    {
+      "id": 2,
+      "text": "Use BFS to plan the route.",
+      "llm_ok": true,
+      "llm_cost": 291.0,
+      "llm_tool": "plan_route",
+      "direct_ok": true,
+      "direct_cost": 291.0,
+      "val_errors": [],
+      "no_val_ok": true,
+      "errors": []
+    },
+    {
+      "id": 3,
+      "text": "Plan with uniform cost search.",
+      "llm_ok": true,
+      "llm_cost": 239.0,
+      "llm_tool": "plan_route",
+      "direct_ok": true,
+      "direct_cost": 239.0,
+      "val_errors": [],
+      "no_val_ok": true,
+      "errors": []
+    },
+    {
+      "id": 4,
+      "text": "Use greedy best first.",
+      "llm_ok": true,
+      "llm_cost": 519.0,
+      "llm_tool": "plan_route",
+      "direct_ok": true,
+      "direct_cost": 519.0,
+      "val_errors": [],
+      "no_val_ok": true,
+      "errors": []
+    },
+    {
+      "id": 5,
+      "text": "Plan with A star.",
+      "llm_ok": true,
+      "llm_cost": 239.0,
+      "llm_tool": "plan_route",
+      "direct_ok": true,
+      "direct_cost": 239.0,
+      "val_errors": [],
+      "no_val_ok": true,
+      "errors": []
+    },
+    {
+      "id": 6,
+      "text": "Avoid mud when planning.",
+      "llm_ok": true,
+      "llm_cost": 419.0,
+      "llm_tool": "plan_route",
+      "direct_ok": true,
+      "direct_cost": 419.0,
+      "val_errors": [],
+      "no_val_ok": true,
+      "errors": []
+    },
+    {
+      "id": 7,
+      "text": "Plan a route that uses less than 200 fuel.",
+      "llm_ok": false,
+      "llm_cost": null,
+      "llm_tool": "plan_route",
+      "direct_ok": false,
+      "direct_cost": null,
+      "val_errors": [],
+      "no_val_ok": false,
+      "errors": []
+    },
+    {
+      "id": 8,
+      "text": "Use A star and avoid mud.",
+      "llm_ok": true,
+      "llm_cost": 419.0,
+      "llm_tool": "plan_route",
+      "direct_ok": true,
+      "direct_cost": 419.0,
+      "val_errors": [],
+      "no_val_ok": true,
+      "errors": []
+    },
+    {
+      "id": 9,
+      "text": "Plan with iterative deepening.",
+      "llm_ok": false,
+      "llm_cost": null,
+      "llm_tool": "plan_route",
+      "direct_ok": false,
+      "direct_cost": null,
+      "val_errors": [],
+      "no_val_ok": false,
+      "errors": []
+    },
+    {
+      "id": 10,
+      "text": "Plan with depth limited search.",
+      "llm_ok": false,
+      "llm_cost": null,
+      "llm_tool": "plan_route",
+      "direct_ok": false,
+      "direct_cost": null,
+      "val_errors": [],
+      "no_val_ok": false,
+      "errors": []
+    },
+    {
+      "id": 11,
+      "text": "Avoid mud and use less than 300 fuel.",
+      "llm_ok": false,
+      "llm_cost": null,
+      "llm_tool": "plan_route",
+      "direct_ok": false,
+      "direct_cost": null,
+      "val_errors": [],
+      "no_val_ok": false,
+      "errors": []
+    },
+    {
+      "id": 12,
+      "text": "Is cell (2, 3) a teleport?",
+      "llm_ok": true,
+      "llm_cost": null,
+      "llm_tool": "twist_info",
+      "direct_ok": true,
+      "direct_cost": null,
+      "val_errors": [],
+      "no_val_ok": true,
+      "errors": []
+    },
+    {
+      "id": 13,
+      "text": "Tell me about wind at cell (40, 40).",
+      "llm_ok": true,
+      "llm_cost": null,
+      "llm_tool": "twist_info",
+      "direct_ok": false,
+      "direct_cost": null,
+      "val_errors": [],
+      "no_val_ok": false,
+      "errors": []
+    },
+    {
+      "id": 14,
+      "text": "Deliver using under sixty fuel.",
+      "llm_ok": true,
+      "llm_cost": 239.0,
+      "llm_tool": "plan_route",
+      "direct_ok": false,
+      "direct_cost": null,
+      "val_errors": [],
+      "no_val_ok": true,
+      "errors": [
+        "ignored:max_fuel"
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Step down one move.",
+      "llm_ok": true,
+      "llm_cost": 239.0,
+      "llm_tool": "plan_route",
+      "direct_ok": true,
+      "direct_cost": 4,
+      "val_errors": [],
+      "no_val_ok": true,
+      "errors": [
+        "wrong_tool",
+        "ignored:action",
+        "invented:algorithm"
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Plan the cheapest route avoiding mud with budget 250.",
+      "llm_ok": true,
+      "llm_cost": 239.0,
+      "llm_tool": "plan_route",
+      "direct_ok": false,
+      "direct_cost": null,
+      "val_errors": [],
+      "no_val_ok": true,
+      "errors": [
+        "ignored:avoid_mud",
+        "ignored:max_fuel"
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Use A star to avoid mud, then tell me about cell (5, 5).",
+      "llm_ok": true,
+      "llm_cost": 419.0,
+      "llm_tool": "plan_route",
+      "direct_ok": true,
+      "direct_cost": 419.0,
+      "val_errors": [],
+      "no_val_ok": true,
+      "errors": []
+    },
+    {
+      "id": 18,
+      "text": "Simulate moving right.",
+      "llm_ok": true,
+      "llm_cost": 7,
+      "llm_tool": "simulate",
+      "direct_ok": true,
+      "direct_cost": 7,
+      "val_errors": [],
+      "no_val_ok": true,
+      "errors": []
+    },
+    {
+      "id": 19,
+      "text": "Plan with less than 500 fuel using greedy.",
+      "llm_ok": false,
+      "llm_cost": null,
+      "llm_tool": "plan_route",
+      "direct_ok": false,
+      "direct_cost": null,
+      "val_errors": [],
+      "no_val_ok": false,
+      "errors": []
+    },
+    {
+      "id": 20,
+      "text": "Avoid mud, use under 400 fuel, plan with A star.",
+      "llm_ok": false,
+      "llm_cost": null,
+      "llm_tool": "plan_route",
+      "direct_ok": false,
+      "direct_cost": null,
+      "val_errors": [],
+      "no_val_ok": false,
+      "errors": []
+    }
+  ],
+  "llm_success": 0.7,
+  "noval_success": 0.65,
+  "direct_success": 0.55,
+  "errors": {
+    "ignored": 4,
+    "wrong_tool": 1,
+    "invented": 1
+  }
+}

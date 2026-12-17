@@ -1,0 +1,10 @@
+Ammar Hassan (534672) | Alyan Khan (534664) | Abdul Mohiz (534658)
+instance_id=79d1e83c grid_size=35
+terrain_cost={'road': 1, 'grass': 4, 'mud': 7, 'ford': 9}
+start=(5, 6) stops=[(22, 13), (18, 22), (32, 2), (29, 13)]
+adversary=interceptor slip=0.25 depth=5
+twists=['wind_drift', 'teleport_tunnels'] third_twist=limited_carrying_capacity
+cost-map build (best of 20):
+  vectorised = 0.0291 ms
+  loop       = 1.0394 ms
+  speed-up   = 35.72x  (maps equal=True)

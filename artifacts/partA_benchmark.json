@@ -1,0 +1,15 @@
+{
+  "stamp": "Ammar Hassan (534672) | Alyan Khan (534664) | Abdul Mohiz (534658)",
+  "instance_id": "79d1e83c",
+  "grid_size": 35,
+  "terrain_cost": {
+    "road": 1,
+    "grass": 4,
+    "mud": 7,
+    "ford": 9
+  },
+  "vectorised_ms": 0.02909999989242351,
+  "loop_ms": 1.0393999998541403,
+  "speedup": 35.71821318544949,
+  "maps_equal": true
+}

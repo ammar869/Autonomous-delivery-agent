@@ -1,0 +1,23 @@
+Ammar Hassan (534672) | Alyan Khan (534664) | Abdul Mohiz (534658)
+instance_id=79d1e83c grid_size=35
+
+B4. A* heuristic comparison (nodes / runtime / peak mem / cost)
+algorithm                  cost    nodes         ms      memKB  ok
+------------------------------------------------------------------
+A*(zero)                  239.0    11739     701.81     3228.2 True
+A*(manhattan_scaled)      239.0    10422     671.01     2695.5 True
+A*(farthest)              239.0     3162     239.29     1003.4 True
+A*(mst)                   239.0     2562     263.81      711.7 True
+
+B3. Empirical consistency (violations should be 0) and h(goal)=0
+  mst                edges=15359 violations=3103 consistent=False h(goal)=0:True
+  manhattan_scaled   edges=15359 violations=5 consistent=False h(goal)=0:True
+  farthest           edges=15359 violations=0 consistent=True h(goal)=0:True
+
+B5. Inadmissible-but-faster (greedy best-first) vs optimal A*
+  optimal_cost=239.0 greedy_cost=519.0 gap=280.0 (117.15%) nodes opt=2562 greedy=1915
+
+B6. IDS under node/memory cap vs A* (full instance)
+  cap=150000
+  A*  complete=True nodes=2562 ms=251.2 memKB=723.1 cost=239.0
+  IDS complete=False nodes=150016 ms=4228.3 memKB=42.7 cost=inf

@@ -1,0 +1,92 @@
+{
+  "stamp": "Ammar Hassan (534672) | Alyan Khan (534664) | Abdul Mohiz (534658)",
+  "B4": [
+    {
+      "config": "79d1e83c",
+      "algorithm": "A*(zero)",
+      "cost": 239.0,
+      "nodes_expanded": 11739,
+      "runtime_ms": 701.8115000000762,
+      "peak_mem_kb": 3228.25,
+      "complete": true
+    },
+    {
+      "config": "79d1e83c",
+      "algorithm": "A*(manhattan_scaled)",
+      "cost": 239.0,
+      "nodes_expanded": 10422,
+      "runtime_ms": 671.0080000000289,
+      "peak_mem_kb": 2695.5234375,
+      "complete": true
+    },
+    {
+      "config": "79d1e83c",
+      "algorithm": "A*(farthest)",
+      "cost": 239.0,
+      "nodes_expanded": 3162,
+      "runtime_ms": 239.28799999998773,
+      "peak_mem_kb": 1003.4140625,
+      "complete": true
+    },
+    {
+      "config": "79d1e83c",
+      "algorithm": "A*(mst)",
+      "cost": 239.0,
+      "nodes_expanded": 2562,
+      "runtime_ms": 263.8110999998844,
+      "peak_mem_kb": 711.734375,
+      "complete": true
+    }
+  ],
+  "B3": {
+    "mst": {
+      "expanded": 4000,
+      "edges_checked": 15359,
+      "violations": 3103,
+      "worst_violation": 40.0,
+      "consistent": false,
+      "h_goal_zero": true
+    },
+    "manhattan_scaled": {
+      "expanded": 4000,
+      "edges_checked": 15359,
+      "violations": 5,
+      "worst_violation": 6.0,
+      "consistent": false,
+      "h_goal_zero": true
+    },
+    "farthest": {
+      "expanded": 4000,
+      "edges_checked": 15359,
+      "violations": 0,
+      "worst_violation": 0.0,
+      "consistent": true,
+      "h_goal_zero": true
+    }
+  },
+  "B5": {
+    "optimal_cost": 239.0,
+    "greedy_cost": 519.0,
+    "gap": 280.0,
+    "gap_pct": 117.15481171548117,
+    "optimal_nodes": 2562,
+    "greedy_nodes": 1915
+  },
+  "B6": {
+    "cap": 150000,
+    "astar": {
+      "complete": true,
+      "nodes": 2562,
+      "ms": 251.1757999998281,
+      "mem_kb": 723.1328125,
+      "cost": 239.0
+    },
+    "ids": {
+      "complete": false,
+      "nodes": 150016,
+      "ms": 4228.3067999999275,
+      "mem_kb": 42.6875,
+      "cost": Infinity
+    }
+  }
+}

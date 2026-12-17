@@ -1,0 +1,13 @@
+Ammar Hassan (534672) | Alyan Khan (534664) | Abdul Mohiz (534658)
+instance_id=79d1e83c
+
+E3. 30 scenarios per configuration (mean ± 95% CI)
+  astar   success= 96.7% cost=253.8±23.7 nodes=3587
+  ucs     success=100.0% cost=259.9±23.3 nodes=11248
+  greedy  success=100.0% cost=545.3±67.3 nodes=2214
+
+Ablation (own heuristic full vs without position component):
+  full nodes=3265 ablated nodes=3758
+  full cost=258.7 ablated cost=255.7
+
+Failure analysis: 1/90 (1.1%) reasons={'node_cap_exceeded': 1}
